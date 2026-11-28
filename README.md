@@ -2,7 +2,7 @@
 
 Digitised stitch grids from the manuscript held by Þjóðminjasafn Íslands. The dataset contains 135 two-colour grids, 0 multicolour or multi-mark grids, and 6 alphabet sheets.
 
-- [Browse and download the TXT grids](https://hideftextiles.github.io/-sjonabok-data-thjms5898/)
+- [Browse and download the TXT grids](https://hideftextiles.github.io/sjonabok-data-thjms5898/)
 - [Source record](https://sarpur.is/is/collection/item/322753/)
 - [Sjónabók source revision](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720)
 
